@@ -40,3 +40,15 @@ I believe in learning by doing. This GitHub profile will document my progress, p
 I'm looking forward to growing, building, collaborating, and contributing to the technology community.
 
 **One step at a time. 🚀**
+
+## My Web Development Projects
+
+### 1. ToyoCraft
+- Platform: WordPress and WooCommerce
+- Description: An online catalogue showcasing African fashion and products.
+- Website: https://toyocraft.com.ng
+
+### 2. Tosho Art Gallery
+- Platform: WordPress
+- Description: A website showcasing artworks and the gallery's offerings.
+- Website: https://toshoartgallery.com
